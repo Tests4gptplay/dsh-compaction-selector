@@ -35,3 +35,7 @@ If DSH requires removal first, remove only the plugin entry; do not clear DSH da
 Restart only when DSH asks. Fully exit, including the tray process, before reopening.
 
 [中文说明](README.md)
+
+## 支持项目 / Support
+
+[GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [支付宝 / Alipay](SPONSOR.md)
