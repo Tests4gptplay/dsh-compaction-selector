@@ -35,3 +35,7 @@ Auto 跟随对话模型。额外次数仅用于自动压力压缩，手动 `/com
 是否重启以 DSH 提示为准；需要时完全退出，包括托盘，再重新打开。
 
 [English](README.en.md)
+
+## 支持项目 / Support
+
+[GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [支付宝 / Alipay](SPONSOR.md)
