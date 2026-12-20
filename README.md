@@ -39,3 +39,7 @@ Auto 跟随对话模型。额外次数仅用于自动压力压缩，手动 `/com
 ## 支持项目 / Support
 
 [GitHub Sponsors](https://github.com/sponsors/Tests4gptplay) · [Ko-fi](https://ko-fi.com/kou392350) · [支付宝 / Alipay](SPONSOR.md)
+
+## 许可证
+
+本项目自有且有权换证的部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第三方内容保留原许可；先前按 MIT 发布的版本仍按原许可使用。
